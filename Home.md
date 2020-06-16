@@ -1,8 +1,11 @@
 # Vítejte na stránce vznikajícího etického a solidárního rozvojového družstva
 
-`Cílem družstva je pomoc a podpora v době po koronavirové krizi a dále. Tvorba nových pracovních příležitostí; rychlé, efektivní zaučení, přenos kompetencí a řešení naléhavých potřeb jednotlivců, obcí (i na venkově) a komunit s důrazem na šetrnost k životnímu prostředí, přechod na unikátní šetrné technologie a harmonii s přírodou apod. Družstvo funguje transparentně a participativně.`
+`Cílem družstva je pomoc a podpora v době po koronavirové krizi a dále. Tvorba nových pracovních příležitostí; rychlé, efektivní zaučení, přenos kompetencí a řešení naléhavých potřeb jednotlivců, obcí (i na venkově) a komunit s důrazem na šetrnost k životnímu prostředí, přechod na unikátní šetrné technologie a harmonii s přírodou apod. Družstvo funguje nanejvýš transparentně a participativně.
+Jde o spin-off projekt [Pirátské putovní univerzity](https://otazky.github.io/), s kterou bude spolupracovat.`
 
 Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme. 
+
+[Nápověda k markdown](https://www.markdownguide.org/cheat-sheet/)
 
 ## Úkoly (hotové úkoly dole)
 - [ ] Založení družstva
