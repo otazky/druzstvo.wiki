@@ -9,16 +9,18 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 
 ## Úkoly (hotové úkoly dole)
 - [ ] Založení družstva
-- [ ] Diagnostická metodika - klienti
-- [ ] Diagnostická metodiky - členové
 - [ ] Pilotní projekt před založením družstva
 - [ ] Výběr prvních projektů
 - [ ] Naplnění webu - texty
 - [ ] Ustavení zakladatelského týmu
-- [ ] Dotažení stanov družstva
+- [ ] Konzultace s právníkem, dotažení stanov družstva
 - [ ] Vytvoření kostry jednoduchého webu
 - [ ] Výroba loga
 - [ ] Výběr názvu
+- [ ] Diagnostická metodika - klienti
+- [ ] Diagnostická metodika - členové
+- [ ] Pomocná participativní metodika výběru projektu
+- [x] 1. kompletní verze stanov družstva
 - [x] Založení wikiny projektu (právě čtete :-))
 - [x] Návrhy názvů
 - [x] Podklady pro logo - začátek
