@@ -9,7 +9,6 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 
 ## Úkoly (hotové úkoly dole)
 - [ ] Založení družstva
-- [ ] Pilotní projekt před založením družstva
 - [ ] Výběr prvních projektů
 - [ ] Naplnění webu - texty
 - [ ] Ustavení zakladatelského týmu
@@ -17,9 +16,20 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 - [ ] Vytvoření kostry jednoduchého webu
 - [ ] Výroba loga
 - [ ] Výběr názvu
+- [ ] 4. testovací projekt (3D tiskárna)
+- [ ] 4. testovací projekt (les)
+- [ ] 3. testovací projekt (volnočasové hlídání dětí)
 - [ ] Diagnostická metodika - klienti
 - [ ] Diagnostická metodika - členové
-- [ ] Pomocná participativní metodika výběru projektu
+- [ ] Pomocná participativní metodika výběru projektu - pravidla rozhodování o "investicích" (2/3)
+- [ ] 2. testovací projekt (100 úsporných kroků)
+- [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (5/5)
+- [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (4/5)
+- [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (3/5)
+- [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (2/5)
+- [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (1/5)
+- [x] 1. testovací projekt před založením družstva (malá prodejna)
+- [x] Pomocná participativní metodika výběru projektu (1/3)
 - [x] 1. kompletní verze stanov družstva
 - [x] Založení wikiny projektu (právě čtete :-))
 - [x] Návrhy názvů
