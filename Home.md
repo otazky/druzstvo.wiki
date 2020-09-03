@@ -1,7 +1,9 @@
 # Vítejte na stránce vznikajícího etického a solidárního rozvojového družstva
 
 `Cílem družstva je pomoc a podpora v době po koronavirové krizi a dále. Tvorba nových pracovních příležitostí (smysluplné práce); rychlé, efektivní zaučení, přenos kompetencí a řešení naléhavých potřeb jednotlivců, obcí (i na venkově) a komunit s důrazem na šetrnost k životnímu prostředí, přechod na unikátní šetrné technologie a harmonii s přírodou apod. Družstvo funguje nanejvýš transparentně a participativně. 
+
 Bude také dělat vlastní aplikovaný (agilní) výzkum: vícerozměrná cena, vizuální deliberace, politický rozměr spotřebitelského chování a individuálních životních stylů`
+
 Jde o spin-off projekt [Pirátské putovní univerzity](https://otazky.github.io/), s kterou bude spolupracovat.
 
 Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme. 
@@ -11,7 +13,7 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 ## Úkoly (hotové úkoly dole)
 - [ ] Založení družstva
 - [ ] Výběr prvních projektů
-- [ ] Naplnění webu - texty
+- [ ] (WEB) Naplnění webu - texty
 - [ ] Ustavení zakladatelského týmu
 - [ ] Konzultace s právníkem, dotažení stanov družstva
 - [ ] Vytvoření kostry jednoduchého webu
@@ -28,6 +30,7 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (3/5)
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (2/5)
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (1/5)
+- [ ] (WEB) příprava webové stránky - první celková koncepce komunikace a ekosystému (spojení s fórem apod.)
 - [x] předběžné poptání účetní
 - [x] GAMIFIKACE: Pomocná participativní metodika výběru projektu - pravidla rozhodování o "investicích" (2/3)
 - [x] 1. testovací projekt před založením družstva (malá prodejna)
