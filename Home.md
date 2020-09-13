@@ -12,7 +12,7 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 
 ## Úkoly (hotové úkoly dole)
 - [ ] Založení družstva
-- [ ] Výběr prvních projektů
+- [ ] Finální výběr prvních projektů
 - [ ] (WEB) Naplnění webu - texty
 - [ ] Ustavení zakladatelského týmu
 - [ ] Konzultace s právníkem, dotažení stanov družstva
@@ -20,17 +20,24 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 - [ ] Výroba loga
 - [ ] Výběr názvu
 - [ ] 5. testovací projekt (3D tiskárna)
-- [ ] 4. testovací projekt (les)
-- [ ] 3. testovací projekt (volnočasové hlídání dětí)
+- [ ] 4. testovací projekt (volnočasové hlídání dětí)
 - [ ] Diagnostická metodika - klienti
 - [ ] Diagnostická metodika - členové
-- [ ] 2. testovací projekt (100 úsporných kroků)
+- [ ] 3. testovací projekt (les)
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (5/5)
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (4/5)
+- [ ] 2. testovací projekt (100 úsporných kroků)
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (3/5)
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (2/5)
 - [ ] série rozhovorů s potenciálními spolupracovníky, blízkými/synergickými projekty (1/5)
+- [ ] oslovení potenciálních spoluzakladatelů (balíček s informacemi pro ně)
+- [ ] databáze dovedností (1. verze)
+- [ ] databáze projektů (1. verze)
+- [ ] databáze členů, zájemců o členství, spolupracovníků a kontaktů (1. verze)
 - [ ] (WEB) příprava webové stránky - první celková koncepce komunikace a ekosystému (spojení s fórem apod.)
+- [ ] GAMIFIKACE: představení prvních projektů/veřejný úkolovník pro web - návrh vizualizace a struktury (3/3) - první umístění zde na WIKINĚ
+- [ ] podmínky vstupu do družstva (diskuze)
+- [ ] užší výběr názvů družstva (max. 2)
 - [x] předběžné poptání účetní
 - [x] GAMIFIKACE: Pomocná participativní metodika výběru projektu - pravidla rozhodování o "investicích" (2/3)
 - [x] 1. testovací projekt před založením družstva (malá prodejna)
@@ -39,7 +46,7 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 - [x] Založení wikiny projektu (právě čtete :-))
 - [x] Návrhy názvů
 - [x] Podklady pro logo - začátek
-- [x] Příklady projektů a jejich financování
+- [x] Příklady projektů a jejich financování (protodatabáze)
 - [x] Přihláška od pirátského PaRo - vysoutěžili jsme cca 14.500 Kč
 - [x] Úvodní popis projektu
 
