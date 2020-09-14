@@ -1,6 +1,6 @@
 # Vítejte na stránce vznikajícího etického a solidárního rozvojového družstva
 
-`Cílem družstva je pomoc a podpora v době po koronavirové krizi a dále. Tvorba nových pracovních příležitostí (smysluplné práce); rychlé, efektivní zaučení, přenos kompetencí a řešení naléhavých potřeb jednotlivců, obcí (i na venkově) a komunit s důrazem na šetrnost k životnímu prostředí, přechod na unikátní šetrné technologie a harmonii s přírodou apod. Družstvo funguje nanejvýš transparentně a participativně. 
+`Cílem družstva je pomoc a podpora v době po koronavirové krizi a dále. Tvorba nových pracovních příležitostí (smysluplné práce), nových typů či kombinací pracovních činností; rychlé, efektivní zaučení, přenos kompetencí a řešení naléhavých potřeb jednotlivců, obcí (i na venkově) a komunit s důrazem na šetrnost k životnímu prostředí, přechod na unikátní šetrné technologie a harmonii s přírodou apod. Družstvo funguje nanejvýš transparentně a participativně. Bude aktivně vytvářet a aktivovat fond dlouhodobých investic.
 
 Bude také dělat vlastní aplikovaný (agilní) výzkum: vícerozměrná cena, vizuální deliberace, politický rozměr spotřebitelského chování a individuálních životních stylů`
 
@@ -8,9 +8,25 @@ Jde o spin-off projekt [Pirátské putovní univerzity](https://otazky.github.io
 
 Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme. 
 
-[Nápověda k markdown](https://www.markdownguide.org/cheat-sheet/)
+**Očekávané založení družstva cca do 2 měsíců (14.9.2020).**
 
-## Úkoly (hotové úkoly dole)
+Kontakt: milus.kotisova@volny.cz, 773 219 196
+
+## Prioritní projekty 
+
+(1. úroveň - na spadnutí, je nutné, je momentálně nejvíce užitečné): 
+* WEB DRUŽSTVA 
+* GAMIFIKACE ÚSPOR/INVESTIC/PROJEKTŮ - video se stručným představením prvních projektů
+* DATABÁZE ÚSPOR
+***
+(2. úroveň - rozdělané, první praktické krůčky): základy programování, tvorba serveru (praktický kurz), udržitelnost prodejny v malých obcích (venkov), péče o les, 
+***
+(3. úroveň - koncepce, rozvrh prvních úkolů, jednoduchá analýza proveditelnosti): dětská skupina, inovace+jazykové vzdělávání v jednom (program pro malé a střední firmy)
+***
+(4. úroveň - nápad): vytvoření pracovní příležitosti pro Martina M., kolektivní bydlení, inovace v obuvnictví
+***
+
+## Jednotlivé úkoly (hotové úkoly dole)
 - [ ] Založení družstva
 - [ ] Finální výběr prvních projektů
 - [ ] (WEB) Naplnění webu - texty
@@ -50,4 +66,4 @@ Zde se dozvíte, jak pokračují přípravné práce a na čem zrovna pracujeme.
 - [x] Přihláška od pirátského PaRo - vysoutěžili jsme cca 14.500 Kč
 - [x] Úvodní popis projektu
 
-
+[Nápověda k markdown](https://www.markdownguide.org/cheat-sheet/)
